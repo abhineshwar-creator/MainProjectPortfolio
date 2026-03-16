@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>abhineshwar's Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+
+body{
+  background:#0b0b0b;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+  position:fixed;
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:18px 40px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(8px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+}
+
+nav h2{letter-spacing:2px}
+
+nav button{
+  background:none;
+  border:1px solid rgba(255,255,255,0.4);
+  color:white;
+  padding:8px 16px;
+  margin-left:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+nav button:hover{
+  background:white;
+  color:black;
+}
+
+/* PAGES */
+.page{
+  min-height:100vh;
+  padding:120px 10% 60px;
+  display:none;
+  animation:fade 0.6s ease;
+}
+
+.page.active{display:block}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* HERO */
+.hero{
+  height:80vh;
+  background:url('Untitled (6).png') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  padding-left:8%;
+}
+
+.hero-content{max-width:500px}
+.hero h1{font-size:3.5rem;margin-bottom:15px}
+.hero p{opacity:0.85;margin-bottom:25px}
+
+.btn{
+  padding:12px 26px;
+  border:1px solid white;
+  background:transparent;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{background:white;color:black}
+
+/* CARD */
+.card{
+  background:#111;
+  padding:25px;
+  margin-bottom:25px;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.video-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+iframe{width:100%;height:180px;border:none}
+
+.social-links a{
+  display:inline-block;
+  margin:8px;
+  padding:10px 18px;
+  border:1px solid rgba(255,255,255,0.4);
+  color:white;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.social-links a:hover{background:white;color:black}
+
+footer{text-align:center;padding:30px;opacity:0.6}
+</style>
+</head>
+<body>
+
+<nav>
+  <h2>WELCOME</h2>
+  <div>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('Skills')">Projects</button>
+    <button onclick="showPage('videos')">Videos</button>
+    <button onclick="showPage('achievements')">Achievements</button>
+    <button onclick="showPage('contact')">Contact</button>
+  </div>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home" class="page active">
+  <div class="hero">
+    <div class="hero-content">
+      <h1>KATNA ABHINESHWAR</h1>
+      <p>Welcome to my website. Explore more about my work,achievements and videos.</p>
+      <button class="btn" onclick="showPage('about')">NEXT PAGE →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT PAGE -->
+<div id="about" class="page">
+  <div class="card">
+    <h2>About Me</h2>
+    <br><br><p> Digital creator and student based in Hyderabad, India.<br> <br>
+Professional Background:<br><br> I currently pursuing a degree in Computer Science Engineering at the Narayana Institute (2023–2025).<br>
+Creative Presence:<br><br> I am maintains an active social media presence focused on cinematography, videography, and nature photography, often featuring content from Narsappaguda village.<br>
+<br>Social Media:<br><br>
+Instagram (Main): @abhineshwarkatna for cinematic reels and village life.<br><br>
+Instagram (Photography): @abhineshwar.scape for nature-focused imagery.<br><br>
+LinkedIn: Abhineshwar Katna for academic and professional networking.</p><br><br>
+<h2>Skills</h2><br>
+<li>Java</li><br>
+<li>Python</li><br>
+<li>HTML</li><br>
+<li>Java Script</li><br>
+<li>C Language</li><br>
+
+    <br>
+    <button class="btn" onclick="showPage('videos')">NEXT PAGE →</button>
+  </div>
+</div>
+
+
+
+
+<!-- VIDEOS PAGE -->
+<div id="videos" class="page">
+  <div class="card">
+    <h2>My Videos</h2><br><br>
+    <div class="video-grid">
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/e0ViymA_fGI?si=1ADfCJGyix242noJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/gIInfUovs8M?si=UhmQx82COK5qiFnY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+
+
+    </div>
+    <br>
+    <button class="btn" onclick="showPage('achievements')">NEXT PAGE →</button>
+  </div>
+</div>
+
+<!-- ACHIEVEMENTS PAGE -->
+<div id="achievements" class="page">
+  <div class="card">
+    <h2>My Achievements</h2><br><br>
+    <ul><sction>
+      <li><h1>Project on Air Purifier</h1></li><br>
+      <img width="600" height="350" src="prototype.jpg"></sction>
+      <section>
+      <li><h1>Datathon Winners</h1></li><br>
+      <img width="600" height="350" src="datathon.jpeg"><br><br><br><br>
+      </section>
+      <section>
+      <li><h1>Completed 500 Difficulty on CodeChef</h1></li><br><br>
+      <img width="600" height="600" src="codechef.jpeg">
+    </ul><br>
+    <br></sction>
+    <button class="btn" onclick="showPage('contact')">NEXT PAGE →</button>
+  </div>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="contact" class="page">
+  <div class="card">
+    <h2>Social Media</h2>
+
+    <div class="social-links">
+
+      <a href="https://youtube.com/@abhineshwarkatna?si=j4wpXfb2lI3zn3vR" target="_blank">
+        <i class="fab fa-youtube"></i> YouTube
+      </a>
+
+      <a href="https://www.instagram.com/abhineshwarkatna?igsh=MW9xcDZnYmpremhjYQ==" target="_blank">
+        <i class="fab fa-instagram"></i> Instagram
+      </a>
+
+      <a href="https://www.linkedin.com/in/abhineshwar-katna-aaa6792a2" target="_blank">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+
+      <a href="https://www.facebook.com/profile.php?id=61577255156569" target="_blank">
+        <i class="fab fa-facebook"></i> Facebook
+      </a>
+
+    </div>
+
+    <br>
+    <button class="btn" onclick="showPage('home')">← BACK TO HOME</button>
+  </div>
+</div>
+<div id="Skills" class="page">
+  <div class="card">
+    <h2>Projects Of HTML</h2><br>
+
+    <div class="social-links">
+
+      <a href="index.html" target="_blank">
+        <i class="fab fa-youtube"></i>bootstrap
+      </a>
+
+      <a href="code.html" target="_blank">
+        <i class="fab fa-instagram"></i> Portfolio
+      </a>
+
+      <a href="message.html" target="_blank">
+        <i class="fab fa-linkedin"></i> Conversion
+      </a>
+
+      <a href="java.html" target="_blank">
+        <i class="fab fa-linkedin"></i> Colour Changer
+      </a>
+
+      <a href="hw1.html" target="_blank">
+        <i class="fab fa-facebook"></i> Sectors
+      </a>
+      <a href="animation.html" target="_blank">
+        <i class="fab fa-facebook"></i> Animations
+      </a>
+      <a href="counter.html" target="_blank">
+        <i class="fab fa-facebook"></i> Counter
+      </a>
+      <a href="/web.html" target="_blank">
+        <i class="fab fa-facebook"></i> Web page
+      </a>
+      <a href="/saved_resource.html" target="_blank">
+        <i class="fab fa-facebook"></i>Resource
+      </a>
+       <a href="/abhi.html" target="_blank">
+        <i class="fab fa-facebook"></i>Welcome page
+      </a>
+       <a href="/index.html" target="_blank">
+        <i class="fab fa-facebook"></i>Application Form
+      </a>
+      <a href="/boots.html" target="_blank">
+        <i class="fab fa-facebook"></i>index
+      </a>
+      <br><br><br>
+      <button class="btn" onclick="showPage('videos')">NEXT PAGE →</button>
+    </div>
+    </div>
+
+
+
+<footer>© katna abhineshwar</footer>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
